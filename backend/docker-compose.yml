@@ -1,0 +1,34 @@
+services:
+  api:
+    build: .
+    container_name: gcc-dashboard-api
+    env_file:
+      - ../.env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app/storage:/app/app/storage
+      - ./logs:/app/logs
+    depends_on:
+      - redis
+
+  dash:
+    build: ../frontend
+    container_name: gcc-dashboard-dash
+    environment:
+      API_BASE_URL: http://api:8000/api
+    ports:
+      - "8050:8050"
+    depends_on:
+      - api
+
+  redis:
+    image: redis:7-alpine
+    container_name: gcc-dashboard-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+
+volumes:
+  redis-data:

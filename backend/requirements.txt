@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic-settings
+pandas
+numpy
+requests
+openpyxl
+pyarrow
+redis
+apscheduler
+python-dotenv
+loguru
+office365-rest-python-client

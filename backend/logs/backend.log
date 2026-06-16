@@ -1,0 +1,57 @@
+2026-06-15 20:43:14.850 | INFO     | app.core.scheduler:start_scheduler:31 - Scheduler started
+2026-06-15 20:47:01.838 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-15 20:47:35.059 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-15 20:47:37.773 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-15 20:51:10.040 | INFO     | app.core.scheduler:stop_scheduler:36 - Scheduler stopped
+2026-06-16 14:34:03.033 | INFO     | app.core.scheduler:start_scheduler:31 - Scheduler started
+2026-06-16 14:40:28.879 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-16 14:41:08.972 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-16 14:41:11.549 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-16 14:49:03.032 | INFO     | app.core.scheduler:refresh:13 - Starting scheduled data refresh
+2026-06-16 14:49:03.543 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-16 14:49:04.154 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset sla3_incs: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-16 14:49:04.661 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset sla4: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-16 14:49:04.666 | INFO     | app.core.scheduler:refresh:15 - Scheduled data refresh finished
+2026-06-16 14:56:05.019 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: Error tokenizing data. C error: Expected 3 fields in line 154, saw 123
+
+2026-06-16 15:00:20.268 | INFO     | app.core.scheduler:stop_scheduler:36 - Scheduler stopped
+2026-06-16 15:03:18.439 | INFO     | app.core.scheduler:start_scheduler:31 - Scheduler started
+2026-06-16 15:03:26.265 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=44e939b887507d109cb5766acebb3579
+2026-06-16 15:13:33.371 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=44e939b887507d109cb5766acebb3579
+2026-06-16 15:18:18.439 | INFO     | app.core.scheduler:refresh:13 - Starting scheduled data refresh
+2026-06-16 15:18:18.796 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=44e939b887507d109cb5766acebb3579
+2026-06-16 15:18:19.140 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset sla3_incs: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=794457431b4ec61803c811b1b24bcb5a
+2026-06-16 15:18:19.492 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset sla4: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=f8fc19bac372a6107832d2477d013142
+2026-06-16 15:18:19.861 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset users: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_user_grmember_list.do?CSV&sysparm_query=group%3D510b5f3c8738a9909cb5766acebb3519%5E&sysparm_view=text_search
+2026-06-16 15:18:20.201 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset ok: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=80f4de8b83c06250be539bcfeeaad3ea
+2026-06-16 15:18:20.549 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset sla3_groups: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_user_group_list.do?CSV&sysparm_query=parent%3Dbe38f36287c9b1109cb5766acebb3543&sysparm_view=
+2026-06-16 15:18:21.008 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset auditkeys: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=e2fac8889f2f325052b31ecbc624ab89&jvar_selected_chart_options_tab=&jvar_report_home_query=&jvar_selected_tab=allReports&sysparm_reportquery=auditkeys
+2026-06-16 15:18:21.352 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset despromovidos: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=be5b6e333c5f6690df4621bcd94892d9&jvar_selected_chart_options_tab=&jvar_report_home_query=&jvar_selected_tab=myReports&jvar_list_order_by=modificationDate&jvar_list_sort_direction=desc
+2026-06-16 15:18:21.696 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset backlog_inc: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=f891b9e59f2fb29052b31ecbc624ab72&jvar_selected_tab=allReports&jvar_list_order_by=&jvar_list_sort_direction=&sysparm_reportquery=GCC%20-%20Backlog&jvar_search_created_by=&jvar_search_table=&jvar_search_report_sys_id=&jvar_report_home_query=&sysparm_use_polaris=true
+2026-06-16 15:18:22.036 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset backlog_ritm: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=1e13bd2d9f6fb29052b31ecbc624abeb&jvar_selected_tab=allReports&jvar_list_order_by=&jvar_list_sort_direction=&sysparm_reportquery=GCC%20-%20Backlog&jvar_search_created_by=&jvar_search_table=&jvar_search_report_sys_id=&jvar_report_home_query=&sysparm_use_polaris=true
+2026-06-16 15:18:22.436 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset calls_acomp: 403 Client Error: Forbidden for url: https://edponcloud.sharepoint.com/sites/FS-EDP_DGU_%20Centro%20de%20Comando
+2026-06-16 15:18:22.443 | INFO     | app.core.scheduler:refresh:15 - Scheduled data refresh finished
+2026-06-16 15:27:06.330 | INFO     | app.core.scheduler:stop_scheduler:36 - Scheduler stopped
+2026-06-16 15:27:22.505 | INFO     | app.core.scheduler:start_scheduler:31 - Scheduler started
+2026-06-16 15:42:22.506 | INFO     | app.core.scheduler:refresh:13 - Starting scheduled data refresh
+2026-06-16 15:42:22.922 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset principal: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=44e939b887507d109cb5766acebb3579
+2026-06-16 15:42:23.309 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset sla3_incs: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=794457431b4ec61803c811b1b24bcb5a
+2026-06-16 15:42:23.703 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset sla4: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=f8fc19bac372a6107832d2477d013142
+2026-06-16 15:42:24.080 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset users: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_user_grmember_list.do?CSV&sysparm_query=group%3D510b5f3c8738a9909cb5766acebb3519%5E&sysparm_view=text_search
+2026-06-16 15:42:24.431 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset ok: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=80f4de8b83c06250be539bcfeeaad3ea
+2026-06-16 15:42:24.784 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset sla3_groups: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_user_group_list.do?CSV&sysparm_query=parent%3Dbe38f36287c9b1109cb5766acebb3543&sysparm_view=
+2026-06-16 15:42:25.139 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset auditkeys: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=e2fac8889f2f325052b31ecbc624ab89&jvar_selected_chart_options_tab=&jvar_report_home_query=&jvar_selected_tab=allReports&sysparm_reportquery=auditkeys
+2026-06-16 15:42:25.472 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset despromovidos: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=be5b6e333c5f6690df4621bcd94892d9&jvar_selected_chart_options_tab=&jvar_report_home_query=&jvar_selected_tab=myReports&jvar_list_order_by=modificationDate&jvar_list_sort_direction=desc
+2026-06-16 15:42:25.839 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset backlog_inc: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=f891b9e59f2fb29052b31ecbc624ab72&jvar_selected_tab=allReports&jvar_list_order_by=&jvar_list_sort_direction=&sysparm_reportquery=GCC%20-%20Backlog&jvar_search_created_by=&jvar_search_table=&jvar_search_report_sys_id=&jvar_report_home_query=&sysparm_use_polaris=true
+2026-06-16 15:42:26.305 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset backlog_ritm: 401 Client Error: Unauthorized for url: https://edp.service-now.com/sys_report_template.do?CSV&jvar_report_id=1e13bd2d9f6fb29052b31ecbc624abeb&jvar_selected_tab=allReports&jvar_list_order_by=&jvar_list_sort_direction=&sysparm_reportquery=GCC%20-%20Backlog&jvar_search_created_by=&jvar_search_table=&jvar_search_report_sys_id=&jvar_report_home_query=&sysparm_use_polaris=true
+2026-06-16 15:42:26.614 | WARNING  | app.connectors.downloader:process_dataset:78 - Failed to process dataset calls_acomp: 403 Client Error: Forbidden for url: https://edponcloud.sharepoint.com/sites/FS-EDP_DGU_%20Centro%20de%20Comando
+2026-06-16 15:42:26.619 | INFO     | app.core.scheduler:refresh:15 - Scheduled data refresh finished
